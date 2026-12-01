@@ -1,0 +1,19 @@
+display_name: "低空AI视觉识别招投标商机雷达"
+display_name_en: "Low-Altitude AI Visual Recognition Tender Radar"
+short_description: "发现低空AI视觉识别商机，核验识别场景与目标类别、算法与模型边界、影像接入及验收指标"
+description: "查询以低空AI视觉识别（低空目标视觉识别与安防感知、无人机巡检影像智能识别、低空AI视觉算法与识别平台、低空视觉识别系统集成与运维升级）为标的的招标、中标、意向与变更公告。按类别、地区、时间、金额筛选；默认全国近30天第1页，分析默认近6个月采样。区分四类业务形态；仅写「低空」「AI视觉」而未披露是视觉识别系统或算法服务，还是整机货物、通用监控设备、通用算法平台、飞行服务、测绘或同词异义品类的，标「视觉识别标的待核验」；未披露识别场景与目标类别、算法与模型边界、影像接入、识别路数与覆盖范围、软硬与接口边界、等保要求、工期与SLA、验收指标的标「识别范围待核验」。范围与计价以原文为准，不预设厂商与算法路线，不代为投标。排除无人机整机与零部件货物、通用视频监控设备运维、通用AI视觉算法与大模型、人脸识别门禁与OCR、工业机器视觉检测设备、低空产业规划与起降场土建、空域管理与飞行服务运营、遥感测绘与通用GIS、通用软件开发与数据中台、通信网络设备与公网套餐、算力服务器单采、无线电干扰与拦截设备单采、消费级航拍与表演服务、监理造价与测试认证。"
+default_prompt: "使用 $low-altitude-ai-visual-recognition-tender-radar 查找低空AI视觉识别商机，并依据公告核验识别场景与目标类别、算法与模型边界、影像接入、识别路数与覆盖范围、软硬与接口边界、等保要求、工期与验收指标。"
+examples_zh:
+  - "查全国近30天低空AI视觉识别项目的招标公告，先看第1页。"
+  - "核验这份低空AI视觉识别公告是否写明识别场景与目标类别、算法与模型边界、影像接入、识别路数与覆盖范围、软硬与接口边界、等保要求、工期与验收指标。"
+  - "分析近6个月低空AI视觉识别公告的地区分布，区分低空目标视觉识别与安防感知、无人机巡检影像智能识别、低空AI视觉算法与识别平台、低空视觉识别系统集成与运维升级，说明样本范围与限制。"
+examples_en:
+  - "Find low-altitude AI visual recognition tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this low-altitude AI visual recognition tender states the recognition scenarios and target classes, algorithm and model boundaries, image access, channel count and coverage, software and hardware boundaries, security, schedule and acceptance criteria."
+  - "Analyze the regional distribution of low-altitude AI visual recognition notices over the last six months, separating target detection and security sensing, UAV inspection image analysis, recognition algorithms and platforms, and system integration with operations upgrades, and state the sample limits."
+interface:
+  display_name: "低空AI视觉识别招投标商机雷达"
+  short_description: "发现低空AI视觉识别商机，核验识别场景与目标类别、算法与模型边界、影像接入及验收指标"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $low-altitude-ai-visual-recognition-tender-radar 查找并核验低空AI视觉识别商机。"
